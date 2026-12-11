@@ -68,7 +68,7 @@ Bathymetry and distance-to-shore values were extracted for all 28,005 telemetry 
 
 
 
-Water Depth Use
+WATER DEPTH USE
 
 Bathymetry values were extracted from the GEBCO dataset and summarized across all telemetry locations.
 
@@ -85,7 +85,7 @@ Maximum = 936
 
 
 
-Distance to Shore
+DISTANCE TO SHORE
 
 Distance-to-shore values were calculated using the Near tool and summarized across all telemetry locations.
 
@@ -102,7 +102,7 @@ Maximum = 388137.018592
 
 
 
-EEZ Point Summary Statistics (Sovereign Frequency)
+EEZ POINT SUMMARY STATISTICS (Sovereign Frequency)
 
 Canada = 142
 
