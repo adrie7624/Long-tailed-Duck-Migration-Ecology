@@ -65,6 +65,7 @@ An ArcPy automation workflow was developed to reproduce the analysis from data p
 
 Bathymetry and distance-to-shore values were extracted for all 28,005 telemetry locations and summarized using descriptive statistics. The tables below report the resulting depth, distance-to-shore, and EEZ summary metric generated from the analysis workflow.
 
+
 Water Depth Use
 
 Bathymetry values were extracted from the GEBCO dataset and summarized across all telemetry locations.
@@ -79,6 +80,7 @@ Minimum = -3593
 
 Maximum = 936
 
+
 Distance to Shore
 
 Distance-to-shore values were calculated using the Near tool and summarized across all telemetry locations.
@@ -92,6 +94,7 @@ Median = 2937.465366
 Minimum = 0.100107
 
 Maximum = 388137.018592
+
 
 EEZ Point Summary Statistics (Sovereign Frequency)
 
